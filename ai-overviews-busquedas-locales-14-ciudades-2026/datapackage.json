@@ -1,0 +1,117 @@
+{
+  "name": "ai-overviews-busquedas-locales-14-ciudades-2026",
+  "title": "Google AI Overviews in local searches in 14 Spanish cities (2026)",
+  "description": "336 mobile Google searches for 12 types of local business (dentist, plumber, lawyer, restaurant, etc.) in 14 Spanish cities, in simple and comparative form: whether Google's AI Overview appeared, whether it was the first element, whether a business map (local pack) was shown, and what kind of sources it cited (Google Maps profiles, directories, social networks, media, websites). Collected and classified by MapaLocal.",
+  "homepage": "https://mapalocal.es/investigaciones/ai-overviews-busquedas-locales/",
+  "version": "2026.2.1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Heorhii Lavrynenko",
+      "role": "author",
+      "organization": "MapaLocal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Search España, resultados en móvil (Android, ubicación en cada ciudad, primera página), capturados el 25 y 26 de noviembre de 2026 (12 ciudades) y el 12 de diciembre de 2026 (Granada y Vigo)"
+    },
+    {
+      "title": "Elaboración y clasificación de fuentes: MapaLocal"
+    }
+  ],
+  "keywords": [
+    "Spain",
+    "España",
+    "Google AI Overviews",
+    "generative engine optimization",
+    "GEO",
+    "local search",
+    "local SEO",
+    "Google Maps",
+    "SERP",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "ai-overviews-busquedas-locales-14-ciudades-2026",
+      "path": "ai-overviews-busquedas-locales-14-ciudades-2026.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ciudad",
+            "type": "string",
+            "description": "City of the search"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Business type (12 sectors)"
+          },
+          {
+            "name": "consulta",
+            "type": "string",
+            "description": "Exact Google query (simple or comparative «mejor…»)"
+          },
+          {
+            "name": "fecha",
+            "type": "string",
+            "description": "Capture date (YYYY-MM-DD); empty in 9 rows"
+          },
+          {
+            "name": "ai_overview",
+            "type": "integer",
+            "description": "1 if Google's AI Overview appeared, 0 otherwise"
+          },
+          {
+            "name": "ai_overview_primero",
+            "type": "integer",
+            "description": "1 if the AI Overview was the first element on the page"
+          },
+          {
+            "name": "fuentes_citadas",
+            "type": "integer",
+            "description": "Number of references cited in the AI Overview"
+          },
+          {
+            "name": "fichas_google_maps",
+            "type": "integer",
+            "description": "References that open a business profile on Google Maps"
+          },
+          {
+            "name": "directorios",
+            "type": "integer",
+            "description": "References to directories and platforms"
+          },
+          {
+            "name": "redes_sociales",
+            "type": "integer",
+            "description": "References to social networks"
+          },
+          {
+            "name": "medios",
+            "type": "integer",
+            "description": "References to media and guides"
+          },
+          {
+            "name": "webs_y_otros",
+            "type": "integer",
+            "description": "References to business websites and others (includes some small directories)"
+          },
+          {
+            "name": "local_pack",
+            "type": "integer",
+            "description": "1 if the page showed the business map (local pack)"
+          }
+        ]
+      }
+    }
+  ]
+}

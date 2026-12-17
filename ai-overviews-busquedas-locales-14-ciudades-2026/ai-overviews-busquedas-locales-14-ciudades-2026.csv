@@ -1,0 +1,337 @@
+ciudad,sector,consulta,fecha,ai_overview,ai_overview_primero,fuentes_citadas,fichas_google_maps,directorios,redes_sociales,medios,webs_y_otros,local_pack
+Madrid,dentista,dentista Madrid,2026-11-25,1,0,22,20,0,1,0,1,1
+Madrid,dentista,mejor dentista en Madrid,2026-11-25,1,1,22,20,0,1,1,0,1
+Madrid,fontanero,fontanero Madrid,2026-11-25,1,0,0,0,0,0,0,0,1
+Madrid,fontanero,mejor fontanero en Madrid,2026-11-25,1,1,9,0,3,0,1,5,1
+Madrid,abogado,abogado Madrid,2026-11-25,1,1,9,0,3,0,1,5,1
+Madrid,abogado,mejor abogado en Madrid,2026-11-25,1,1,23,20,1,0,1,1,1
+Madrid,restaurante,restaurantes Madrid,2026-11-25,0,0,0,0,0,0,0,0,1
+Madrid,restaurante,mejores restaurantes en Madrid,2026-11-25,1,1,23,21,0,1,1,0,0
+Madrid,peluqueria,peluquería Madrid,2026-11-25,1,0,10,3,5,1,0,1,0
+Madrid,peluqueria,mejor peluquería en Madrid,2026-11-25,1,1,23,20,0,0,2,1,1
+Madrid,fisioterapeuta,fisioterapeuta Madrid,2026-11-25,1,0,0,0,0,0,0,0,1
+Madrid,fisioterapeuta,mejor fisioterapeuta en Madrid,2026-11-25,1,1,26,20,3,0,0,3,1
+Madrid,taller,taller mecánico Madrid,2026-11-25,1,0,26,20,3,0,0,3,1
+Madrid,taller,mejor taller mecánico en Madrid,2026-11-25,1,1,6,0,1,0,1,4,1
+Madrid,inmobiliaria,inmobiliaria Madrid,2026-11-25,1,1,25,20,0,2,1,2,0
+Madrid,inmobiliaria,mejor inmobiliaria en Madrid,2026-11-25,1,1,23,20,1,0,0,2,0
+Madrid,veterinario,veterinario Madrid,2026-11-25,1,0,21,20,0,1,0,0,1
+Madrid,veterinario,mejor veterinario en Madrid,2026-11-25,1,1,21,20,1,0,0,0,1
+Madrid,gimnasio,gimnasio Madrid,2026-11-25,1,0,23,20,0,0,1,2,1
+Madrid,gimnasio,mejor gimnasio en Madrid,2026-11-25,1,1,24,20,0,2,2,0,1
+Madrid,academia_ingles,academia de inglés Madrid,2026-11-25,1,0,8,0,1,1,3,3,1
+Madrid,academia_ingles,mejor academia de inglés en Madrid,2026-11-25,1,1,25,20,0,1,1,3,1
+Madrid,gestoria,gestoría Madrid,2026-11-25,1,0,10,0,4,1,1,4,1
+Madrid,gestoria,mejor gestoría en Madrid,2026-11-25,1,1,6,0,2,0,2,2,1
+Barcelona,dentista,dentista Barcelona,2026-11-25,1,1,25,20,2,0,0,3,1
+Barcelona,dentista,mejor dentista en Barcelona,2026-11-25,1,1,24,20,2,0,0,2,1
+Barcelona,fontanero,fontanero Barcelona,2026-11-25,1,1,6,3,2,0,0,1,1
+Barcelona,fontanero,mejor fontanero en Barcelona,2026-11-25,1,1,5,0,1,0,1,3,1
+Barcelona,abogado,abogado Barcelona,2026-11-25,1,1,8,0,0,0,0,8,1
+Barcelona,abogado,mejor abogado en Barcelona,2026-11-25,1,1,9,0,3,1,0,5,1
+Barcelona,restaurante,restaurantes Barcelona,2026-11-25,1,1,23,20,3,0,0,0,1
+Barcelona,restaurante,mejores restaurantes en Barcelona,2026-11-25,1,1,24,20,2,0,2,0,0
+Barcelona,peluqueria,peluquería Barcelona,2026-11-25,1,0,27,20,3,0,1,3,0
+Barcelona,peluqueria,mejor peluquería en Barcelona,2026-11-25,1,1,25,20,2,1,2,0,0
+Barcelona,fisioterapeuta,fisioterapeuta Barcelona,2026-11-25,0,0,0,0,0,0,0,0,1
+Barcelona,fisioterapeuta,mejor fisioterapeuta en Barcelona,2026-11-25,1,1,26,20,2,0,0,4,1
+Barcelona,taller,taller mecánico Barcelona,2026-11-25,1,0,7,0,1,0,0,6,1
+Barcelona,taller,mejor taller mecánico en Barcelona,2026-11-25,1,1,0,0,0,0,0,0,1
+Barcelona,inmobiliaria,inmobiliaria Barcelona,2026-11-25,1,0,23,20,0,0,0,3,1
+Barcelona,inmobiliaria,mejor inmobiliaria en Barcelona,2026-11-25,1,1,6,0,3,0,1,2,1
+Barcelona,veterinario,veterinario Barcelona,2026-11-25,1,0,21,20,0,0,0,1,1
+Barcelona,veterinario,mejor veterinario en Barcelona,2026-11-25,1,1,26,20,0,0,1,5,1
+Barcelona,gimnasio,gimnasio Barcelona,2026-11-25,1,1,29,20,0,0,1,8,1
+Barcelona,gimnasio,mejor gimnasio en Barcelona,2026-11-25,1,1,25,20,1,1,2,1,1
+Barcelona,academia_ingles,academia de inglés Barcelona,2026-11-25,1,0,24,20,0,0,0,4,1
+Barcelona,academia_ingles,mejor academia de inglés en Barcelona,2026-11-25,1,1,25,20,0,0,0,5,1
+Barcelona,gestoria,gestoría Barcelona,2026-11-25,1,0,6,0,1,0,1,4,1
+Barcelona,gestoria,mejor gestoría en Barcelona,2026-11-25,0,0,0,0,0,0,0,0,1
+Valencia,dentista,dentista Valencia,2026-11-25,1,1,22,20,1,0,0,1,1
+Valencia,dentista,mejor dentista en Valencia,2026-11-25,1,1,24,20,2,0,0,2,1
+Valencia,fontanero,fontanero Valencia,2026-11-25,1,1,7,3,2,0,0,2,1
+Valencia,fontanero,mejor fontanero en Valencia,2026-11-25,1,1,8,0,5,1,0,2,1
+Valencia,abogado,abogado Valencia,2026-11-25,1,0,6,0,0,0,0,6,1
+Valencia,abogado,mejor abogado en Valencia,2026-11-25,1,1,7,0,2,0,1,4,1
+Valencia,restaurante,restaurantes Valencia,2026-11-25,1,1,23,20,1,1,0,1,0
+Valencia,restaurante,mejores restaurantes en Valencia,2026-11-25,1,1,25,20,0,0,3,2,0
+Valencia,peluqueria,peluquería Valencia,2026-11-25,1,0,23,20,2,1,0,0,1
+Valencia,peluqueria,mejor peluquería en Valencia,2026-11-25,1,0,25,20,1,0,1,3,1
+Valencia,fisioterapeuta,fisioterapeuta Valencia,2026-11-25,1,0,28,20,1,0,1,6,1
+Valencia,fisioterapeuta,mejor fisioterapeuta en Valencia,2026-11-25,1,1,24,20,3,0,0,1,1
+Valencia,taller,taller mecánico Valencia,2026-11-25,1,0,24,20,0,0,0,4,1
+Valencia,taller,mejor taller mecánico en Valencia,,0,0,0,0,0,0,0,0,0
+Valencia,inmobiliaria,inmobiliaria Valencia,2026-11-25,1,1,24,19,1,0,1,3,1
+Valencia,inmobiliaria,mejor inmobiliaria en Valencia,2026-11-25,1,1,26,20,1,0,1,4,1
+Valencia,veterinario,veterinario Valencia,2026-11-25,1,0,26,20,0,0,0,6,1
+Valencia,veterinario,mejor veterinario en Valencia,2026-11-25,1,1,26,20,0,1,1,4,1
+Valencia,gimnasio,gimnasio Valencia,2026-11-25,1,0,28,20,0,0,0,8,1
+Valencia,gimnasio,mejor gimnasio en Valencia,2026-11-25,1,1,25,20,0,2,0,3,1
+Valencia,academia_ingles,academia de inglés Valencia,2026-11-25,1,0,24,20,0,0,0,4,1
+Valencia,academia_ingles,mejor academia de inglés en Valencia,2026-11-25,1,1,23,20,1,1,0,1,1
+Valencia,gestoria,gestoría Valencia,2026-11-25,1,0,7,0,1,0,0,6,1
+Valencia,gestoria,mejor gestoría en Valencia,2026-11-25,1,1,6,0,4,1,0,1,1
+Sevilla,dentista,dentista Sevilla,2026-11-25,1,1,23,20,2,0,0,1,0
+Sevilla,dentista,mejor dentista en Sevilla,2026-11-25,1,1,24,20,2,0,0,2,1
+Sevilla,fontanero,fontanero Sevilla,2026-11-25,1,0,25,20,1,0,1,3,1
+Sevilla,fontanero,mejor fontanero en Sevilla,2026-11-25,1,1,0,0,0,0,0,0,1
+Sevilla,abogado,abogado Sevilla,2026-11-25,1,1,24,20,1,0,0,3,1
+Sevilla,abogado,mejor abogado en Sevilla,2026-11-25,1,1,9,0,1,1,2,5,1
+Sevilla,restaurante,restaurantes Sevilla,2026-11-25,1,1,22,20,0,0,1,1,0
+Sevilla,restaurante,mejores restaurantes en Sevilla,2026-11-25,0,0,0,0,0,0,0,0,1
+Sevilla,peluqueria,peluquería Sevilla,2026-11-25,1,0,0,0,0,0,0,0,1
+Sevilla,peluqueria,mejor peluquería en Sevilla,2026-11-25,1,1,27,20,3,1,0,3,1
+Sevilla,fisioterapeuta,fisioterapeuta Sevilla,2026-11-25,1,0,27,20,2,0,0,5,1
+Sevilla,fisioterapeuta,mejor fisioterapeuta en Sevilla,2026-11-25,1,1,24,20,2,0,0,2,1
+Sevilla,taller,taller mecánico Sevilla,2026-11-25,1,0,22,20,0,0,0,2,1
+Sevilla,taller,mejor taller mecánico en Sevilla,2026-11-25,1,1,21,20,0,1,0,0,1
+Sevilla,inmobiliaria,inmobiliaria Sevilla,2026-11-25,1,1,25,20,1,0,0,4,1
+Sevilla,inmobiliaria,mejor inmobiliaria en Sevilla,2026-11-25,1,1,26,20,2,0,0,4,1
+Sevilla,veterinario,veterinario Sevilla,2026-11-25,1,0,25,20,0,0,0,5,1
+Sevilla,veterinario,mejor veterinario en Sevilla,2026-11-25,1,0,26,20,0,0,1,5,1
+Sevilla,gimnasio,gimnasio Sevilla,2026-11-25,1,0,27,20,0,0,0,7,1
+Sevilla,gimnasio,mejor gimnasio en Sevilla,2026-11-25,1,1,24,20,0,1,0,3,0
+Sevilla,academia_ingles,academia de inglés Sevilla,2026-11-25,1,1,24,20,0,0,0,4,1
+Sevilla,academia_ingles,mejor academia de inglés en Sevilla,2026-11-25,1,1,25,20,0,0,0,5,1
+Sevilla,gestoria,gestoría Sevilla,2026-11-25,1,0,10,0,2,1,0,7,1
+Sevilla,gestoria,mejor gestoría en Sevilla,2026-11-25,1,1,10,0,5,0,2,3,1
+Zaragoza,dentista,dentista Zaragoza,2026-11-25,1,1,24,20,2,0,0,2,1
+Zaragoza,dentista,mejor dentista en Zaragoza,2026-11-25,0,0,0,0,0,0,0,0,1
+Zaragoza,fontanero,fontanero Zaragoza,2026-11-25,1,0,7,0,2,0,0,5,1
+Zaragoza,fontanero,mejor fontanero en Zaragoza,2026-11-25,1,1,7,0,2,0,2,3,1
+Zaragoza,abogado,abogado Zaragoza,2026-11-25,1,0,10,0,0,0,1,9,1
+Zaragoza,abogado,mejor abogado en Zaragoza,2026-11-25,1,1,6,0,1,0,0,5,1
+Zaragoza,restaurante,restaurantes Zaragoza,2026-11-25,1,0,23,20,2,0,1,0,1
+Zaragoza,restaurante,mejores restaurantes en Zaragoza,2026-11-25,1,0,23,20,1,1,0,1,1
+Zaragoza,peluqueria,peluquería Zaragoza,2026-11-26,1,0,24,20,1,0,1,2,1
+Zaragoza,peluqueria,mejor peluquería en Zaragoza,2026-11-26,1,0,24,20,1,1,0,2,1
+Zaragoza,fisioterapeuta,fisioterapeuta Zaragoza,2026-11-26,1,0,23,20,0,0,0,3,1
+Zaragoza,fisioterapeuta,mejor fisioterapeuta en Zaragoza,2026-11-26,1,1,24,20,2,0,0,2,1
+Zaragoza,taller,taller mecánico Zaragoza,2026-11-26,0,0,0,0,0,0,0,0,0
+Zaragoza,taller,mejor taller mecánico en Zaragoza,2026-11-26,1,1,21,20,0,1,0,0,1
+Zaragoza,inmobiliaria,inmobiliaria Zaragoza,2026-11-26,1,1,26,20,2,0,0,4,1
+Zaragoza,inmobiliaria,mejor inmobiliaria en Zaragoza,2026-11-26,1,1,21,20,0,0,0,1,1
+Zaragoza,veterinario,veterinario Zaragoza,2026-11-26,0,0,0,0,0,0,0,0,1
+Zaragoza,veterinario,mejor veterinario en Zaragoza,2026-11-26,1,1,26,20,0,1,0,5,1
+Zaragoza,gimnasio,gimnasio Zaragoza,2026-11-26,1,0,29,20,0,0,1,8,0
+Zaragoza,gimnasio,mejor gimnasio en Zaragoza,2026-11-26,1,0,29,20,0,2,1,6,0
+Zaragoza,academia_ingles,academia de inglés Zaragoza,2026-11-26,1,0,24,20,0,0,0,4,1
+Zaragoza,academia_ingles,mejor academia de inglés en Zaragoza,2026-11-26,0,0,0,0,0,0,0,0,1
+Zaragoza,gestoria,gestoría Zaragoza,2026-11-26,1,0,25,20,1,0,0,4,1
+Zaragoza,gestoria,mejor gestoría en Zaragoza,2026-11-26,1,1,7,0,3,0,1,3,1
+Málaga,dentista,dentista Málaga,2026-11-26,1,1,25,20,2,0,0,3,1
+Málaga,dentista,mejor dentista en Málaga,2026-11-26,1,1,25,20,3,0,0,2,1
+Málaga,fontanero,fontanero Málaga,2026-11-26,1,0,6,0,2,0,0,4,1
+Málaga,fontanero,mejor fontanero en Málaga,2026-11-26,1,1,7,0,3,0,0,4,1
+Málaga,abogado,abogado Málaga,2026-11-26,1,0,8,0,0,0,1,7,1
+Málaga,abogado,mejor abogado en Málaga,2026-11-26,1,1,10,0,2,0,1,7,1
+Málaga,restaurante,restaurantes Málaga,2026-11-26,1,1,25,20,1,0,2,2,0
+Málaga,restaurante,mejores restaurantes en Málaga,2026-11-26,1,1,24,20,0,0,1,3,0
+Málaga,peluqueria,peluquería Málaga,2026-11-26,0,0,0,0,0,0,0,0,1
+Málaga,peluqueria,mejor peluquería en Málaga,2026-11-26,1,0,29,20,5,0,2,2,0
+Málaga,fisioterapeuta,fisioterapeuta Málaga,2026-11-26,1,1,30,20,2,0,1,7,1
+Málaga,fisioterapeuta,mejor fisioterapeuta en Málaga,2026-11-26,1,1,26,20,2,0,0,4,1
+Málaga,taller,taller mecánico Málaga,2026-11-26,1,0,0,0,0,0,0,0,1
+Málaga,taller,mejor taller mecánico en Málaga,2026-11-26,1,1,8,0,0,0,2,6,1
+Málaga,inmobiliaria,inmobiliaria Málaga,2026-11-26,1,1,27,20,0,0,1,6,1
+Málaga,inmobiliaria,mejor inmobiliaria en Málaga,2026-11-26,1,1,24,20,2,0,1,1,1
+Málaga,veterinario,veterinario Málaga,2026-11-26,1,0,24,20,0,0,0,4,1
+Málaga,veterinario,mejor veterinario en Málaga,,0,0,0,0,0,0,0,0,0
+Málaga,gimnasio,gimnasio Málaga,2026-11-26,1,0,26,20,0,0,0,6,0
+Málaga,gimnasio,mejor gimnasio en Málaga,2026-11-26,1,1,28,20,1,1,0,6,0
+Málaga,academia_ingles,academia de inglés Málaga,2026-11-26,1,0,28,20,0,0,0,8,1
+Málaga,academia_ingles,mejor academia de inglés en Málaga,2026-11-26,1,1,26,20,0,0,0,6,1
+Málaga,gestoria,gestoría Málaga,2026-11-26,1,0,26,20,1,0,0,5,1
+Málaga,gestoria,mejor gestoría en Málaga,2026-11-26,1,1,23,20,3,0,0,0,1
+Murcia,dentista,dentista Murcia,2026-11-26,1,1,24,20,2,0,0,2,1
+Murcia,dentista,mejor dentista en Murcia,2026-11-26,1,1,25,20,2,0,0,3,1
+Murcia,fontanero,fontanero Murcia,2026-11-26,1,0,6,0,2,0,1,3,1
+Murcia,fontanero,mejor fontanero en Murcia,2026-11-26,1,1,5,0,1,1,1,2,1
+Murcia,abogado,abogado Murcia,2026-11-26,1,1,26,20,1,0,0,5,1
+Murcia,abogado,mejor abogado en Murcia,2026-11-26,1,1,11,0,2,2,0,7,1
+Murcia,restaurante,restaurantes Murcia,2026-11-26,1,0,24,21,0,0,2,1,1
+Murcia,restaurante,mejores restaurantes en Murcia,2026-11-26,1,1,25,20,1,0,1,3,0
+Murcia,peluqueria,peluquería Murcia,2026-11-26,1,0,23,20,0,2,0,1,1
+Murcia,peluqueria,mejor peluquería en Murcia,2026-11-26,1,0,22,20,0,0,1,1,1
+Murcia,fisioterapeuta,fisioterapeuta Murcia,2026-11-26,1,1,10,0,2,0,0,8,1
+Murcia,fisioterapeuta,mejor fisioterapeuta en Murcia,2026-11-26,1,1,25,20,2,0,0,3,1
+Murcia,taller,taller mecánico Murcia,2026-11-26,1,0,6,0,0,1,0,5,1
+Murcia,taller,mejor taller mecánico en Murcia,,0,0,0,0,0,0,0,0,0
+Murcia,inmobiliaria,inmobiliaria Murcia,2026-11-26,1,1,24,20,1,0,0,3,1
+Murcia,inmobiliaria,mejor inmobiliaria en Murcia,2026-11-26,1,0,22,20,0,0,0,2,1
+Murcia,veterinario,veterinario Murcia,2026-11-26,1,0,28,20,0,1,0,7,1
+Murcia,veterinario,mejor veterinario en Murcia,2026-11-26,1,1,34,20,4,3,2,5,1
+Murcia,gimnasio,gimnasio Murcia,2026-11-26,1,1,28,20,0,0,1,7,0
+Murcia,gimnasio,mejor gimnasio en Murcia,2026-11-26,1,0,25,20,0,0,1,4,0
+Murcia,academia_ingles,academia de inglés Murcia,2026-11-26,1,0,25,20,0,0,0,5,1
+Murcia,academia_ingles,mejor academia de inglés en Murcia,2026-11-26,1,1,21,20,1,0,0,0,1
+Murcia,gestoria,gestoría Murcia,2026-11-26,1,0,24,20,2,1,0,1,1
+Murcia,gestoria,mejor gestoría en Murcia,,0,0,0,0,0,0,0,0,0
+Bilbao,dentista,dentista Bilbao,2026-11-26,1,1,26,20,2,0,0,4,1
+Bilbao,dentista,mejor dentista en Bilbao,2026-11-26,1,1,26,20,2,0,0,4,1
+Bilbao,fontanero,fontanero Bilbao,2026-11-26,1,0,10,0,3,0,1,6,1
+Bilbao,fontanero,mejor fontanero en Bilbao,,0,0,0,0,0,0,0,0,0
+Bilbao,abogado,abogado Bilbao,2026-11-26,1,0,25,20,1,0,0,4,1
+Bilbao,abogado,mejor abogado en Bilbao,2026-11-26,1,1,6,0,2,0,0,4,1
+Bilbao,restaurante,restaurantes Bilbao,2026-11-26,1,0,24,20,1,0,1,2,1
+Bilbao,restaurante,mejores restaurantes en Bilbao,2026-11-26,1,1,23,20,1,0,1,1,1
+Bilbao,peluqueria,peluquería Bilbao,2026-11-26,1,0,23,20,0,0,0,3,0
+Bilbao,peluqueria,mejor peluquería en Bilbao,2026-11-26,1,0,5,0,0,0,1,4,1
+Bilbao,fisioterapeuta,fisioterapeuta Bilbao,2026-11-26,1,0,26,20,1,0,0,5,1
+Bilbao,fisioterapeuta,mejor fisioterapeuta en Bilbao,2026-11-26,1,1,26,20,2,0,0,4,1
+Bilbao,taller,taller mecánico Bilbao,2026-11-26,1,0,8,0,1,1,0,6,1
+Bilbao,taller,mejor taller mecánico en Bilbao,2026-11-26,1,1,27,26,0,0,0,1,1
+Bilbao,inmobiliaria,inmobiliaria Bilbao,2026-11-26,1,0,25,20,2,0,0,3,1
+Bilbao,inmobiliaria,mejor inmobiliaria en Bilbao,2026-11-26,1,0,28,20,3,0,1,4,0
+Bilbao,veterinario,veterinario Bilbao,2026-11-26,1,0,26,20,0,1,0,5,1
+Bilbao,veterinario,mejor veterinario en Bilbao,2026-11-26,1,1,23,20,2,0,0,1,1
+Bilbao,gimnasio,gimnasio Bilbao,2026-11-26,1,1,29,20,0,0,1,8,0
+Bilbao,gimnasio,mejor gimnasio en Bilbao,2026-11-26,1,0,26,20,0,0,1,5,0
+Bilbao,academia_ingles,academia de inglés Bilbao,2026-11-26,0,0,0,0,0,0,0,0,1
+Bilbao,academia_ingles,mejor academia de inglés en Bilbao,2026-11-26,1,1,22,20,0,0,0,2,1
+Bilbao,gestoria,gestoría Bilbao,2026-11-26,1,0,23,20,1,0,0,2,1
+Bilbao,gestoria,mejor gestoría en Bilbao,2026-11-26,1,1,30,20,3,0,0,7,1
+Alicante,dentista,dentista Alicante,2026-11-26,1,1,25,20,2,0,0,3,1
+Alicante,dentista,mejor dentista en Alicante,2026-11-26,1,0,26,20,3,0,0,3,1
+Alicante,fontanero,fontanero Alicante,2026-11-26,1,1,23,20,2,0,0,1,1
+Alicante,fontanero,mejor fontanero en Alicante,,0,0,0,0,0,0,0,0,0
+Alicante,abogado,abogado Alicante,2026-11-26,1,0,9,0,0,0,0,9,1
+Alicante,abogado,mejor abogado en Alicante,2026-11-26,1,1,24,20,1,0,0,3,1
+Alicante,restaurante,restaurantes Alicante,2026-11-26,1,1,24,20,2,0,2,0,0
+Alicante,restaurante,mejores restaurantes en Alicante,2026-11-26,1,1,27,20,2,0,2,3,0
+Alicante,peluqueria,peluquería Alicante,2026-11-26,1,0,26,20,2,0,1,3,1
+Alicante,peluqueria,mejor peluquería en Alicante,2026-11-26,1,1,25,20,1,0,0,4,1
+Alicante,fisioterapeuta,fisioterapeuta Alicante,2026-11-26,1,1,22,20,1,0,0,1,1
+Alicante,fisioterapeuta,mejor fisioterapeuta en Alicante,2026-11-26,1,1,26,20,2,0,0,4,1
+Alicante,taller,taller mecánico Alicante,2026-11-26,0,0,0,0,0,0,0,0,1
+Alicante,taller,mejor taller mecánico en Alicante,2026-11-26,1,1,6,0,0,1,0,5,1
+Alicante,inmobiliaria,inmobiliaria Alicante,2026-11-26,1,1,28,20,3,0,0,5,1
+Alicante,inmobiliaria,mejor inmobiliaria en Alicante,2026-11-26,1,1,23,20,1,1,0,1,1
+Alicante,veterinario,veterinario Alicante,2026-11-26,1,0,25,20,0,0,0,5,1
+Alicante,veterinario,mejor veterinario en Alicante,2026-11-26,1,1,23,20,1,1,1,0,1
+Alicante,gimnasio,gimnasio Alicante,2026-11-26,1,0,24,20,0,0,0,4,1
+Alicante,gimnasio,mejor gimnasio en Alicante,2026-11-26,1,0,26,20,1,0,1,4,1
+Alicante,academia_ingles,academia de inglés Alicante,2026-11-26,1,1,27,20,0,0,1,6,1
+Alicante,academia_ingles,mejor academia de inglés en Alicante,2026-11-26,1,1,22,20,2,0,0,0,1
+Alicante,gestoria,gestoría Alicante,2026-11-26,0,0,0,0,0,0,0,0,1
+Alicante,gestoria,mejor gestoría en Alicante,2026-11-26,1,1,21,20,1,0,0,0,1
+Elche,dentista,dentista Elche,2026-11-26,1,0,25,20,2,0,0,3,1
+Elche,dentista,mejor dentista en Elche,2026-11-26,1,1,32,20,4,0,1,7,1
+Elche,fontanero,fontanero Elche,2026-11-26,1,0,6,0,2,0,1,3,1
+Elche,fontanero,mejor fontanero en Elche,2026-11-26,1,1,11,0,7,1,0,3,1
+Elche,abogado,abogado Elche,2026-11-26,0,0,0,0,0,0,0,0,1
+Elche,abogado,mejor abogado en Elche,2026-11-26,1,1,27,20,0,0,0,7,1
+Elche,restaurante,restaurantes Elche,2026-11-26,1,0,9,0,2,2,3,2,0
+Elche,restaurante,mejores restaurantes en Elche,2026-11-26,1,0,26,20,2,0,3,1,1
+Elche,peluqueria,peluquería Elche,2026-11-26,1,0,0,0,0,0,0,0,1
+Elche,peluqueria,mejor peluquería en Elche,2026-11-26,1,0,21,20,0,0,0,1,1
+Elche,fisioterapeuta,fisioterapeuta Elche,2026-11-26,1,1,7,0,1,0,0,6,1
+Elche,fisioterapeuta,mejor fisioterapeuta en Elche,2026-11-26,1,1,22,20,0,1,0,1,1
+Elche,taller,taller mecánico Elche,2026-11-26,1,0,8,0,0,1,0,7,1
+Elche,taller,mejor taller mecánico en Elche,2026-11-26,1,1,0,0,0,0,0,0,1
+Elche,inmobiliaria,inmobiliaria Elche,2026-11-26,1,0,26,20,0,0,0,6,1
+Elche,inmobiliaria,mejor inmobiliaria en Elche,2026-11-26,1,1,23,20,3,0,0,0,1
+Elche,veterinario,veterinario Elche,2026-11-26,1,0,7,3,0,0,0,4,1
+Elche,veterinario,mejor veterinario en Elche,2026-11-26,1,1,0,0,0,0,0,0,1
+Elche,gimnasio,gimnasio Elche,2026-11-26,1,0,27,20,0,1,1,5,0
+Elche,gimnasio,mejor gimnasio en Elche,2026-11-26,0,0,0,0,0,0,0,0,1
+Elche,academia_ingles,academia de inglés Elche,2026-11-26,1,0,28,20,0,1,1,6,1
+Elche,academia_ingles,mejor academia de inglés en Elche,,0,0,0,0,0,0,0,0,0
+Elche,gestoria,gestoría Elche,2026-11-26,0,0,0,0,0,0,0,0,1
+Elche,gestoria,mejor gestoría en Elche,2026-11-26,1,1,22,20,1,1,0,0,1
+Benidorm,dentista,dentista Benidorm,2026-11-26,1,0,27,20,2,0,0,5,1
+Benidorm,dentista,mejor dentista en Benidorm,2026-11-26,1,0,24,20,2,0,0,2,1
+Benidorm,fontanero,fontanero Benidorm,2026-11-26,0,0,0,0,0,0,0,0,1
+Benidorm,fontanero,mejor fontanero en Benidorm,2026-11-26,1,1,10,5,3,1,1,0,1
+Benidorm,abogado,abogado Benidorm,2026-11-26,1,0,6,0,2,0,0,4,1
+Benidorm,abogado,mejor abogado en Benidorm,,0,0,0,0,0,0,0,0,0
+Benidorm,restaurante,restaurantes Benidorm,2026-11-26,1,0,23,20,2,0,0,1,1
+Benidorm,restaurante,mejores restaurantes en Benidorm,2026-11-26,1,1,22,20,2,0,0,0,0
+Benidorm,peluqueria,peluquería Benidorm,2026-11-26,1,0,25,20,1,1,0,3,1
+Benidorm,peluqueria,mejor peluquería en Benidorm,2026-11-26,1,1,25,20,4,0,0,1,1
+Benidorm,fisioterapeuta,fisioterapeuta Benidorm,2026-11-26,1,0,26,20,1,0,1,4,1
+Benidorm,fisioterapeuta,mejor fisioterapeuta en Benidorm,2026-11-26,1,0,26,20,2,1,0,3,1
+Benidorm,taller,taller mecánico Benidorm,2026-11-26,1,0,24,20,0,1,1,2,1
+Benidorm,taller,mejor taller mecánico en Benidorm,2026-11-26,1,1,21,20,1,0,0,0,1
+Benidorm,inmobiliaria,inmobiliaria Benidorm,2026-11-26,1,0,26,20,2,0,0,4,1
+Benidorm,inmobiliaria,mejor inmobiliaria en Benidorm,2026-11-26,1,1,22,20,1,1,0,0,1
+Benidorm,veterinario,veterinario Benidorm,2026-11-26,1,0,23,20,2,1,0,0,1
+Benidorm,veterinario,mejor veterinario en Benidorm,2026-11-26,1,1,14,13,0,0,1,0,1
+Benidorm,gimnasio,gimnasio Benidorm,2026-11-26,1,0,24,20,0,0,0,4,1
+Benidorm,gimnasio,mejor gimnasio en Benidorm,2026-11-26,1,1,25,20,0,3,1,1,1
+Benidorm,academia_ingles,academia de inglés Benidorm,2026-11-26,1,0,26,20,0,0,0,6,1
+Benidorm,academia_ingles,mejor academia de inglés en Benidorm,,0,0,0,0,0,0,0,0,0
+Benidorm,gestoria,gestoría Benidorm,2026-11-26,1,0,24,20,2,1,0,1,1
+Benidorm,gestoria,mejor gestoría en Benidorm,2026-11-26,1,1,21,20,0,1,0,0,1
+Torrevieja,dentista,dentista Torrevieja,2026-11-26,1,1,26,20,2,0,0,4,1
+Torrevieja,dentista,mejor dentista en Torrevieja,2026-11-26,1,1,23,20,2,0,0,1,1
+Torrevieja,fontanero,fontanero Torrevieja,2026-11-26,1,0,7,0,2,0,1,4,1
+Torrevieja,fontanero,mejor fontanero en Torrevieja,2026-11-26,1,1,9,0,6,0,1,2,1
+Torrevieja,abogado,abogado Torrevieja,2026-11-26,0,0,0,0,0,0,0,0,1
+Torrevieja,abogado,mejor abogado en Torrevieja,2026-11-26,1,1,6,0,3,0,0,3,1
+Torrevieja,restaurante,restaurantes Torrevieja,2026-11-26,1,0,21,20,1,0,0,0,0
+Torrevieja,restaurante,mejores restaurantes en Torrevieja,2026-11-26,1,0,24,20,3,1,0,0,0
+Torrevieja,peluqueria,peluquería Torrevieja,2026-11-26,0,0,0,0,0,0,0,0,1
+Torrevieja,peluqueria,mejor peluquería en Torrevieja,2026-11-26,1,0,23,20,1,1,0,1,1
+Torrevieja,fisioterapeuta,fisioterapeuta Torrevieja,2026-11-26,1,0,22,20,1,0,0,1,1
+Torrevieja,fisioterapeuta,mejor fisioterapeuta en Torrevieja,2026-11-26,1,1,9,0,5,1,0,3,1
+Torrevieja,taller,taller mecánico Torrevieja,2026-11-26,1,0,22,19,0,0,0,3,1
+Torrevieja,taller,mejor taller mecánico en Torrevieja,2026-11-26,1,1,25,20,2,1,0,2,1
+Torrevieja,inmobiliaria,inmobiliaria Torrevieja,2026-11-26,1,0,25,20,1,0,0,4,1
+Torrevieja,inmobiliaria,mejor inmobiliaria en Torrevieja,2026-11-26,1,1,22,20,1,0,0,1,1
+Torrevieja,veterinario,veterinario Torrevieja,2026-11-26,1,0,24,20,1,1,1,1,1
+Torrevieja,veterinario,mejor veterinario en Torrevieja,2026-11-26,1,1,23,20,0,0,0,3,1
+Torrevieja,gimnasio,gimnasio Torrevieja,2026-11-26,1,0,25,20,0,1,0,4,1
+Torrevieja,gimnasio,mejor gimnasio en Torrevieja,2026-11-26,1,1,22,20,0,0,0,2,1
+Torrevieja,academia_ingles,academia de inglés Torrevieja,2026-11-26,1,0,26,20,0,1,0,5,1
+Torrevieja,academia_ingles,mejor academia de inglés en Torrevieja,2026-11-26,1,1,21,18,0,1,0,2,0
+Torrevieja,gestoria,gestoría Torrevieja,2026-11-26,1,0,26,20,2,0,0,4,1
+Torrevieja,gestoria,mejor gestoría en Torrevieja,2026-11-26,1,1,24,20,1,1,1,1,1
+Granada,abogado,mejor abogado en Granada,2026-12-12,1,1,,,,,,,1
+Granada,abogado,abogado Granada,2026-12-12,1,1,,,,,,,1
+Granada,academia_ingles,mejor academia de inglés en Granada,2026-12-12,1,0,,,,,,,1
+Granada,academia_ingles,academia de inglés Granada,2026-12-12,1,0,,,,,,,1
+Granada,dentista,mejor dentista en Granada,2026-12-12,1,0,,,,,,,1
+Granada,dentista,dentista Granada,2026-12-12,1,0,,,,,,,1
+Granada,fisioterapeuta,mejor fisioterapeuta en Granada,2026-12-12,1,1,,,,,,,1
+Granada,fisioterapeuta,fisioterapeuta Granada,2026-12-12,1,0,,,,,,,1
+Granada,fontanero,mejor fontanero en Granada,2026-12-12,1,1,,,,,,,1
+Granada,fontanero,fontanero Granada,2026-12-12,1,1,,,,,,,1
+Granada,gestoria,mejor gestoría en Granada,2026-12-12,1,1,,,,,,,1
+Granada,gestoria,gestoría Granada,2026-12-12,1,0,,,,,,,1
+Granada,gimnasio,mejor gimnasio en Granada,2026-12-12,1,1,,,,,,,1
+Granada,gimnasio,gimnasio Granada,2026-12-12,1,0,,,,,,,1
+Granada,inmobiliaria,mejor inmobiliaria en Granada,2026-12-12,0,0,,,,,,,1
+Granada,inmobiliaria,inmobiliaria Granada,2026-12-12,1,1,,,,,,,1
+Granada,peluqueria,mejor peluquería en Granada,2026-12-12,1,1,,,,,,,1
+Granada,peluqueria,peluquería Granada,2026-12-12,1,0,,,,,,,1
+Granada,restaurante,mejores restaurantes en Granada,2026-12-12,1,0,,,,,,,1
+Granada,restaurante,restaurantes Granada,2026-12-12,1,1,,,,,,,1
+Granada,taller,mejor taller mecánico en Granada,2026-12-12,1,1,,,,,,,1
+Granada,taller,taller mecánico Granada,2026-12-12,1,0,,,,,,,1
+Granada,veterinario,mejor veterinario en Granada,2026-12-12,1,1,,,,,,,1
+Granada,veterinario,veterinario Granada,2026-12-12,1,0,,,,,,,1
+Vigo,abogado,mejor abogado en Vigo,2026-12-12,1,1,,,,,,,1
+Vigo,abogado,abogado Vigo,2026-12-12,1,1,,,,,,,1
+Vigo,academia_ingles,mejor academia de inglés en Vigo,2026-12-12,1,1,,,,,,,1
+Vigo,academia_ingles,academia de inglés Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,dentista,mejor dentista en Vigo,2026-12-12,1,1,,,,,,,1
+Vigo,dentista,dentista Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,fisioterapeuta,mejor fisioterapeuta en Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,fisioterapeuta,fisioterapeuta Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,fontanero,mejor fontanero en Vigo,2026-12-12,1,1,,,,,,,1
+Vigo,fontanero,fontanero Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,gestoria,mejor gestoría en Vigo,2026-12-12,0,0,,,,,,,1
+Vigo,gestoria,gestoría Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,gimnasio,mejor gimnasio en Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,gimnasio,gimnasio Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,inmobiliaria,mejor inmobiliaria en Vigo,2026-12-12,1,1,,,,,,,1
+Vigo,inmobiliaria,inmobiliaria Vigo,2026-12-12,0,0,,,,,,,1
+Vigo,peluqueria,mejor peluquería en Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,peluqueria,peluquería Vigo,2026-12-12,1,1,,,,,,,1
+Vigo,restaurante,mejores restaurantes en Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,restaurante,restaurantes Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,taller,mejor taller mecánico en Vigo,2026-12-12,1,1,,,,,,,1
+Vigo,taller,taller mecánico Vigo,2026-12-12,1,0,,,,,,,1
+Vigo,veterinario,mejor veterinario en Vigo,2026-12-12,1,1,,,,,,,1
+Vigo,veterinario,veterinario Vigo,2026-12-12,1,0,,,,,,,1

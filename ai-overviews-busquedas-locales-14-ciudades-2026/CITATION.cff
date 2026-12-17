@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Resúmenes de IA de Google en búsquedas locales en 14 ciudades de España (2026)"
+authors:
+  - family-names: Lavrynenko
+    given-names: Heorhii
+    orcid: "https://orcid.org/0009-0006-5449-9494"
+    affiliation: MapaLocal
+version: "2026.2.1"
+date-released: 2026-11-26
+license: CC-BY-4.0
+url: "https://mapalocal.es/investigaciones/ai-overviews-busquedas-locales/"
+keywords:
+  - "Spain"
+  - "España"
+  - "Google AI Overviews"
+  - "generative engine optimization"
+  - "GEO"
+  - "local search"
+  - "local SEO"
+  - "Google Maps"
+  - "SERP"
+  - "open data"
+doi: "10.5281/zenodo.25349564"
