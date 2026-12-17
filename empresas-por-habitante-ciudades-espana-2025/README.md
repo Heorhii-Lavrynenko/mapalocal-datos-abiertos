@@ -30,6 +30,7 @@ Active companies, population and companies per 1,000 inhabitants in the 67 Spani
 
 Número de empresas activas, población y empresas por cada 1.000 habitantes en los 67 municipios de España con 100.000 habitantes o más a 1 de enero de 2025, más Benidorm y Torrevieja. Incluye la variación de empresas y de población entre 2023 y 2025 y el peso de nueve grupos de actividad. Datos del Directorio Central de Empresas (DIRCE) y del Padrón municipal del INE, cruzados por MapaLocal.
 
+- DOI (all versions): [10.5281/zenodo.25333741](https://doi.org/10.5281/zenodo.25333741)
 - Rows: 69
 - Study (Spanish, with charts and analysis): https://mapalocal.es/investigaciones/empresas-por-habitante-ciudades-espana/
 - Author: Heorhii Lavrynenko (ORCID [0009-0006-5449-9494](https://orcid.org/0009-0006-5449-9494)), MapaLocal
@@ -86,4 +87,4 @@ Los datos corresponden a las tablas del INE disponibles en noviembre de 2026; si
 
 ## How to cite
 
-Lavrynenko, H. (2026). Empresas por cada 1.000 habitantes en 69 ciudades de España (2023–2025) [Data set]. MapaLocal. https://mapalocal.es/investigaciones/empresas-por-habitante-ciudades-espana/
+Lavrynenko, H. (2026). Empresas por cada 1.000 habitantes en 69 ciudades de España (2023–2025) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25333741
