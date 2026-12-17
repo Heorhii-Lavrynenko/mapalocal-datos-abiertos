@@ -1,0 +1,15 @@
+# MapaLocal · Datos abiertos / Open data
+
+Datos de los estudios de [MapaLocal](https://mapalocal.es/investigaciones/) sobre negocios locales en España, en formato abierto (CSV) con su metodología.
+Data behind MapaLocal's studies on local businesses in Spain, as open CSV files with methodology.
+
+Autor / Author: Heorhii Lavrynenko · ORCID [0009-0006-5449-9494](https://orcid.org/0009-0006-5449-9494) · MapaLocal
+
+Licencia / License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Atribución / Attribution: «Fuente: MapaLocal (mapalocal.es) · Heorhii Lavrynenko», con enlace al estudio cuando sea posible.
+
+| Conjunto de datos / Dataset | Fuentes / Sources | Estudio / Study |
+|---|---|---|
+| [Empresas por cada 1.000 habitantes en 69 ciudades de España (2023–2025)](empresas-por-habitante-ciudades-espana-2025/) | INE DIRCE, Padrón | [mapalocal.es](https://mapalocal.es/investigaciones/empresas-por-habitante-ciudades-espana/) |
+
+Cada carpeta incluye: CSV, `README.md` (metodología y columnas), `CITATION.cff`, `datapackage.json`.
+Each folder contains: CSV, `README.md` (method and columns), `CITATION.cff`, `datapackage.json`.

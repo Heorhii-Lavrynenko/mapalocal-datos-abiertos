@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Empresas por cada 1.000 habitantes en 69 ciudades de España (2023–2025)"
+authors:
+  - family-names: Lavrynenko
+    given-names: Heorhii
+    orcid: "https://orcid.org/0009-0006-5449-9494"
+    affiliation: MapaLocal
+version: "2025.1"
+date-released: 2026-11-27
+license: CC-BY-4.0
+url: "https://mapalocal.es/investigaciones/empresas-por-habitante-ciudades-espana/"
+keywords:
+  - "Spain"
+  - "España"
+  - "municipalities"
+  - "business demography"
+  - "DIRCE"
+  - "INE"
+  - "companies per capita"
+  - "local business"
+  - "Comunitat Valenciana"
+  - "open data"

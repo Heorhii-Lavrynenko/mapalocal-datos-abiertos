@@ -1,0 +1,137 @@
+{
+  "name": "empresas-por-habitante-ciudades-espana-2025",
+  "title": "Companies per 1,000 inhabitants in 69 Spanish cities (2023–2025)",
+  "description": "Active companies, population and companies per 1,000 inhabitants in the 67 Spanish municipalities with 100,000 or more inhabitants on 1 January 2025, plus Benidorm and Torrevieja. Includes the change in companies and population between 2023 and 2025 and the share of nine activity groups. Built by MapaLocal from the INE Central Business Directory (DIRCE) and the municipal population register (Padrón).",
+  "homepage": "https://mapalocal.es/investigaciones/empresas-por-habitante-ciudades-espana/",
+  "version": "2025.1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Heorhii Lavrynenko",
+      "role": "author",
+      "organization": "MapaLocal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "INE, Directorio Central de Empresas (DIRCE), tabla 4721: empresas activas por municipio y actividad principal, a 1 de enero de 2023, 2024 y 2025"
+    },
+    {
+      "title": "INE, Cifras oficiales de población de los municipios españoles (Padrón municipal), a 1 de enero de 2023 y 2025"
+    }
+  ],
+  "keywords": [
+    "Spain",
+    "España",
+    "municipalities",
+    "business demography",
+    "DIRCE",
+    "INE",
+    "companies per capita",
+    "local business",
+    "Comunitat Valenciana",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "empresas-por-habitante-ciudades-espana-2025",
+      "path": "empresas-por-habitante-ciudades-espana-2025.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "posicion",
+            "type": "integer",
+            "description": "Rank by companies per 1,000 inhabitants (1 = highest)"
+          },
+          {
+            "name": "ciudad",
+            "type": "string",
+            "description": "Municipality"
+          },
+          {
+            "name": "poblacion_2025",
+            "type": "integer",
+            "description": "Population on 1 January 2025 (Padrón)"
+          },
+          {
+            "name": "empresas_2025",
+            "type": "integer",
+            "description": "Active companies on 1 January 2025 (DIRCE)"
+          },
+          {
+            "name": "empresas_por_1000_hab_2025",
+            "type": "number",
+            "description": "Companies per 1,000 inhabitants, 2025"
+          },
+          {
+            "name": "empresas_2023",
+            "type": "integer",
+            "description": "Active companies on 1 January 2023 (DIRCE)"
+          },
+          {
+            "name": "variacion_empresas_2023_2025_pct",
+            "type": "number",
+            "description": "Change in companies 2023–2025, %"
+          },
+          {
+            "name": "variacion_poblacion_2023_2025_pct",
+            "type": "number",
+            "description": "Change in population 2023–2025, %"
+          },
+          {
+            "name": "pct_industria",
+            "type": "number",
+            "description": "% of companies: INE group «Industrias extractivas (excepto construcción)», the industry group in INE table 4721"
+          },
+          {
+            "name": "pct_construccion",
+            "type": "number",
+            "description": "% of companies: construction"
+          },
+          {
+            "name": "pct_comercio",
+            "type": "number",
+            "description": "% of companies: trade, transport and storage, hospitality"
+          },
+          {
+            "name": "pct_info",
+            "type": "number",
+            "description": "% of companies: information and communication"
+          },
+          {
+            "name": "pct_finanzas",
+            "type": "number",
+            "description": "% of companies: finance and insurance"
+          },
+          {
+            "name": "pct_inmobiliarias",
+            "type": "number",
+            "description": "% of companies: real estate"
+          },
+          {
+            "name": "pct_profesionales",
+            "type": "number",
+            "description": "% of companies: professional, scientific, technical, administrative and support"
+          },
+          {
+            "name": "pct_educ_sanidad",
+            "type": "number",
+            "description": "% of companies: NACE sections P and Q (education; health and social work)"
+          },
+          {
+            "name": "pct_ocio_otros",
+            "type": "number",
+            "description": "% of companies: NACE sections R and S (arts, entertainment and recreation; other services)"
+          }
+        ]
+      }
+    }
+  ]
+}

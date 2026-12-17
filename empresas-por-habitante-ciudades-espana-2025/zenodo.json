@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "upload_type": "dataset",
+    "title": "Empresas por cada 1.000 habitantes en 69 ciudades de España (2023–2025)",
+    "creators": [
+      {
+        "name": "Lavrynenko, Heorhii",
+        "orcid": "0009-0006-5449-9494",
+        "affiliation": "MapaLocal"
+      }
+    ],
+    "description": "<p>Active companies, population and companies per 1,000 inhabitants in the 67 Spanish municipalities with 100,000 or more inhabitants on 1 January 2025, plus Benidorm and Torrevieja. Includes the change in companies and population between 2023 and 2025 and the share of nine activity groups. Built by MapaLocal from the INE Central Business Directory (DIRCE) and the municipal population register (Padrón).</p><p>Número de empresas activas, población y empresas por cada 1.000 habitantes en los 67 municipios de España con 100.000 habitantes o más a 1 de enero de 2025, más Benidorm y Torrevieja. Incluye la variación de empresas y de población entre 2023 y 2025 y el peso de nueve grupos de actividad. Datos del Directorio Central de Empresas (DIRCE) y del Padrón municipal del INE, cruzados por MapaLocal.</p><p><strong>Sources:</strong></p><ul><li>INE, Directorio Central de Empresas (DIRCE), tabla 4721: empresas activas por municipio y actividad principal, a 1 de enero de 2023, 2024 y 2025</li><li>INE, Cifras oficiales de población de los municipios españoles (Padrón municipal), a 1 de enero de 2023 y 2025</li></ul><p><strong>Method:</strong></p><ul><li>Scope: municipalities with 100,000 or more inhabitants in the Padrón on 1 January 2025 (67), plus Benidorm and Torrevieja because of their weight in the Valencian Community economy.</li><li>Companies per 1,000 inhabitants = DIRCE active companies on 1 January 2025 / Padrón population on 1 January 2025 × 1,000, rounded to one decimal.</li><li>Changes are computed only between 2023 and 2025: INE reports a DIRCE series break on 1 January 2023, so earlier years are not comparable.</li><li>Activity percentages are the share of each of the nine DIRCE activity groups in the municipality's total companies in 2025; they add up to 100%.</li><li>DIRCE counts companies by the municipality of their registered seat, not establishments: a chain with many outlets counts once, where its seat is.</li></ul><p>Full study (Spanish): <a href=\"https://mapalocal.es/investigaciones/empresas-por-habitante-ciudades-espana/\">https://mapalocal.es/investigaciones/empresas-por-habitante-ciudades-espana/</a></p>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Spain",
+      "España",
+      "municipalities",
+      "business demography",
+      "DIRCE",
+      "INE",
+      "companies per capita",
+      "local business",
+      "Comunitat Valenciana",
+      "open data"
+    ],
+    "version": "2025.1",
+    "language": "spa",
+    "publication_date": "2026-11-27",
+    "related_identifiers": [
+      {
+        "identifier": "https://mapalocal.es/investigaciones/empresas-por-habitante-ciudades-espana/",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report"
+      }
+    ],
+    "additional_descriptions": [
+      {
+        "description": "<p>Companies per 1,000 inhabitants in 69 Spanish cities (2023–2025)</p>",
+        "type": "other",
+        "lang": "eng"
+      }
+    ],
+    "notes": "Attribution / Atribución: Fuente: MapaLocal (mapalocal.es) · Heorhii Lavrynenko. Figures come from the INE tables available in November 2026; if INE revises them, values may change. Companies are counted as DIRCE counts them, including self-employed natural persons with business activity."
+  }
+}
