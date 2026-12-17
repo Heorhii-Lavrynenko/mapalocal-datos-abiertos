@@ -1,0 +1,300 @@
+{
+  "name": "idiomas-151-ciudades-espana-ine-ecepov-2021",
+  "title": "Languages spoken in 151 Spanish cities (ECEPOV 2021)",
+  "description": "Number of people who speak each language (with difficulty or well) and speakers per 100 inhabitants in the 151 Spanish municipalities with more than 50,000 inhabitants plus provincial capitals: Spanish, co-official languages (Catalan, Valencian, Galician, Basque and others) and foreign languages (English, French, German, Arabic, Romanian, Chinese and others). Data from the INE survey of essential characteristics of population and housing (ECEPOV) 2021, divided by MapaLocal by the 2021 Padrón population.",
+  "homepage": "https://mapalocal.es/investigaciones/idiomas-ciudades-espana/",
+  "version": "2021.1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Heorhii Lavrynenko",
+      "role": "author",
+      "organization": "MapaLocal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "INE, Encuesta de Características Esenciales de la Población y las Viviendas (ECEPOV) 2021, tabla «Personas que hablan con dificultad o bien cada lengua», datos municipales (tabla 55778). Consulta: 27 de noviembre de 2026"
+    },
+    {
+      "title": "INE, Metodología de la ECEPOV 2021, febrero de 2023"
+    },
+    {
+      "title": "INE, Cifras oficiales de población de los municipios españoles (Padrón municipal), 1 de enero de 2021"
+    }
+  ],
+  "keywords": [
+    "Spain",
+    "España",
+    "languages",
+    "multilingualism",
+    "Valencian",
+    "Catalan",
+    "census survey",
+    "INE",
+    "ECEPOV",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "idiomas-151-ciudades-espana-ine-ecepov-2021",
+      "path": "idiomas-151-ciudades-espana-ine-ecepov-2021.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ciudad",
+            "type": "string",
+            "description": "Municipality"
+          },
+          {
+            "name": "municipio_ine",
+            "type": "string",
+            "description": "Municipality name as in the INE table"
+          },
+          {
+            "name": "poblacion_padron_2021",
+            "type": "integer",
+            "description": "Padrón population on 1 January 2021"
+          },
+          {
+            "name": "castellano_hablantes",
+            "type": "integer",
+            "description": "People who speak Spanish with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "catalan_hablantes",
+            "type": "integer",
+            "description": "People who speak Catalan with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "valenciano_hablantes",
+            "type": "integer",
+            "description": "People who speak Valencian with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "gallego_hablantes",
+            "type": "integer",
+            "description": "People who speak Galician with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "euskera_hablantes",
+            "type": "integer",
+            "description": "People who speak Basque with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "catalan_mallorquin_menorquin_ibicenco_o_formenterense_hablantes",
+            "type": "integer",
+            "description": "People who speak Catalan (Balearic varieties) with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "asturiano_hablantes",
+            "type": "integer",
+            "description": "People who speak Asturian with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "tamazight_hablantes",
+            "type": "integer",
+            "description": "People who speak Tamazight with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "chelja_tarifit_o_rifeno_hablantes",
+            "type": "integer",
+            "description": "People who speak Shilha, Tarifit or Riffian with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "ingles_hablantes",
+            "type": "integer",
+            "description": "People who speak English with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "frances_hablantes",
+            "type": "integer",
+            "description": "People who speak French with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "aleman_hablantes",
+            "type": "integer",
+            "description": "People who speak German with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "italiano_hablantes",
+            "type": "integer",
+            "description": "People who speak Italian with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "portugues_hablantes",
+            "type": "integer",
+            "description": "People who speak Portuguese with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "rumano_hablantes",
+            "type": "integer",
+            "description": "People who speak Romanian with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "arabe_hablantes",
+            "type": "integer",
+            "description": "People who speak Arabic with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "ruso_hablantes",
+            "type": "integer",
+            "description": "People who speak Russian with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "chino_hablantes",
+            "type": "integer",
+            "description": "People who speak Chinese with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "ucraniano_hablantes",
+            "type": "integer",
+            "description": "People who speak Ukrainian with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "bulgaro_hablantes",
+            "type": "integer",
+            "description": "People who speak Bulgarian with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "neerlandes_hablantes",
+            "type": "integer",
+            "description": "People who speak Dutch with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "otra_hablantes",
+            "type": "integer",
+            "description": "People who speak other language with difficulty or well (ECEPOV 2021); empty if INE does not publish it"
+          },
+          {
+            "name": "castellano_por_100_hab",
+            "type": "string",
+            "description": "Spanish speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "catalan_por_100_hab",
+            "type": "string",
+            "description": "Catalan speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "valenciano_por_100_hab",
+            "type": "string",
+            "description": "Valencian speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "gallego_por_100_hab",
+            "type": "string",
+            "description": "Galician speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "euskera_por_100_hab",
+            "type": "string",
+            "description": "Basque speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "catalan_mallorquin_menorquin_ibicenco_o_formenterense_por_100_hab",
+            "type": "string",
+            "description": "Catalan (Balearic varieties) speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "asturiano_por_100_hab",
+            "type": "string",
+            "description": "Asturian speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "tamazight_por_100_hab",
+            "type": "string",
+            "description": "Tamazight speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "chelja_tarifit_o_rifeno_por_100_hab",
+            "type": "string",
+            "description": "Shilha, Tarifit or Riffian speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "ingles_por_100_hab",
+            "type": "string",
+            "description": "English speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "frances_por_100_hab",
+            "type": "string",
+            "description": "French speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "aleman_por_100_hab",
+            "type": "string",
+            "description": "German speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "italiano_por_100_hab",
+            "type": "string",
+            "description": "Italian speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "portugues_por_100_hab",
+            "type": "string",
+            "description": "Portuguese speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "rumano_por_100_hab",
+            "type": "string",
+            "description": "Romanian speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "arabe_por_100_hab",
+            "type": "string",
+            "description": "Arabic speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "ruso_por_100_hab",
+            "type": "string",
+            "description": "Russian speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "chino_por_100_hab",
+            "type": "string",
+            "description": "Chinese speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "ucraniano_por_100_hab",
+            "type": "string",
+            "description": "Ukrainian speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "bulgaro_por_100_hab",
+            "type": "string",
+            "description": "Bulgarian speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "neerlandes_por_100_hab",
+            "type": "string",
+            "description": "Dutch speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "otra_por_100_hab",
+            "type": "string",
+            "description": "other language speakers per 100 inhabitants; «<1» when INE does not publish it (under 1%)"
+          },
+          {
+            "name": "lenguas_1pct",
+            "type": "integer",
+            "description": "Number of languages, excluding Spanish and «other», with a published figure (1% or more of the population)"
+          },
+          {
+            "name": "fuente",
+            "type": "string",
+            "description": "Source of each row"
+          }
+        ]
+      }
+    }
+  ]
+}
