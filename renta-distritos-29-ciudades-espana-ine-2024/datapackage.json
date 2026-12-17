@@ -1,0 +1,120 @@
+{
+  "name": "renta-distritos-29-ciudades-espana-ine-2024",
+  "title": "Income by census district in 29 Spanish cities (ADRH 2024)",
+  "description": "Mean net income per person in 2024 and 2019, Gini index, P80/P20 ratio, population below 60% and above 200% of the national median, population, share of Spanish nationals and mean age in 254 census districts of 29 Spanish cities. Data from the INE Household Income Distribution Atlas (ADRH), October 2026 edition; indicative area names assigned by MapaLocal.",
+  "homepage": "https://mapalocal.es/investigaciones/renta-distritos-ciudades-espana/",
+  "version": "2024.1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Heorhii Lavrynenko",
+      "role": "author",
+      "organization": "MapaLocal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "INE, Atlas de distribución de renta de los hogares (ADRH), 2024: indicadores de renta media y mediana, índice de Gini y distribución P80/P20, porcentaje de población por debajo o encima de umbrales relativos, indicadores demográficos. Consulta: 25 de noviembre de 2026"
+    },
+    {
+      "title": "INE, nota de prensa del ADRH 2024, 19 de octubre de 2026 (renta neta media nacional por persona: 15.948 €)"
+    },
+    {
+      "title": "INE, Cartografía de secciones censales, 2024; OpenStreetMap, para identificar los barrios de cada distrito censal"
+    }
+  ],
+  "keywords": [
+    "Spain",
+    "España",
+    "income",
+    "inequality",
+    "census districts",
+    "neighbourhoods",
+    "INE",
+    "ADRH",
+    "Comunitat Valenciana",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "renta-distritos-29-ciudades-espana-ine-2024",
+      "path": "renta-distritos-29-ciudades-espana-ine-2024.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ciudad",
+            "type": "string",
+            "description": "Municipality"
+          },
+          {
+            "name": "distrito_censal",
+            "type": "string",
+            "description": "INE census district code within the municipality"
+          },
+          {
+            "name": "zona",
+            "type": "string",
+            "description": "Indicative area name (municipal district or main neighbourhoods of the census district)"
+          },
+          {
+            "name": "anio",
+            "type": "integer",
+            "description": "Reference year"
+          },
+          {
+            "name": "renta_neta_media_persona_eur",
+            "type": "number",
+            "description": "Mean net income per person, euros, 2024"
+          },
+          {
+            "name": "renta_neta_media_persona_2019_eur",
+            "type": "number",
+            "description": "Mean net income per person, current euros, 2019"
+          },
+          {
+            "name": "indice_gini",
+            "type": "number",
+            "description": "Gini index"
+          },
+          {
+            "name": "p80_p20",
+            "type": "number",
+            "description": "Income distribution P80/P20"
+          },
+          {
+            "name": "pct_bajo_60_mediana",
+            "type": "number",
+            "description": "% of population with income per consumption unit below 60% of the national median"
+          },
+          {
+            "name": "pct_sobre_200_mediana",
+            "type": "number",
+            "description": "% of population with income per consumption unit above 200% of the national median"
+          },
+          {
+            "name": "poblacion",
+            "type": "integer",
+            "description": "Population (ADRH demographic indicators)"
+          },
+          {
+            "name": "pct_poblacion_espanola",
+            "type": "number",
+            "description": "% of population with Spanish nationality"
+          },
+          {
+            "name": "edad_media",
+            "type": "number",
+            "description": "Mean age of the population"
+          }
+        ]
+      }
+    }
+  ]
+}
