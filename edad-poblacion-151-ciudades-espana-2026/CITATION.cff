@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Edad de la población en 151 ciudades de España (2021–2026)"
+authors:
+  - family-names: Lavrynenko
+    given-names: Heorhii
+    orcid: "https://orcid.org/0009-0006-5449-9494"
+    affiliation: MapaLocal
+version: "2026.1"
+date-released: 2026-12-08
+license: CC-BY-4.0
+url: "https://mapalocal.es/investigaciones/edad-poblacion-ciudades-espana/"
+keywords:
+  - "Spain"
+  - "España"
+  - "cities"
+  - "population age"
+  - "ageing"
+  - "census"
+  - "INE"
+  - "demography"
+  - "Comunitat Valenciana"
+  - "open data"
+doi: "10.5281/zenodo.25335938"
