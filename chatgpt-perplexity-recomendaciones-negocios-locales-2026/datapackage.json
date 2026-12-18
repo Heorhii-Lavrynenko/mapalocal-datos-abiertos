@@ -1,0 +1,112 @@
+{
+  "name": "chatgpt-perplexity-recomendaciones-negocios-locales-2026",
+  "title": "Which local businesses ChatGPT and Perplexity recommend in 12 Spanish cities (2026)",
+  "description": "48 questions («Which is the best dentist / plumber / lawyer in [city]?» and «Which are the best restaurants in [city]?») asked to ChatGPT and Perplexity in 12 Spanish cities on 2 December 2026: how many businesses each assistant recommends, how many match the Google map for the equivalent search, and which websites they consult or cite. Business names are not included. Compiled by MapaLocal.",
+  "homepage": "https://mapalocal.es/investigaciones/chatgpt-perplexity-recomiendan-negocios-locales/",
+  "version": "2026.1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Heorhii Lavrynenko",
+      "role": "author",
+      "organization": "MapaLocal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ChatGPT (OpenAI, gpt-4o-mini con búsqueda web) y Perplexity (sonar), respuestas obtenidas por API el 2 de diciembre de 2026"
+    },
+    {
+      "title": "Google España, resultados de búsqueda en móvil con mapa de negocios, 25 y 26 de noviembre de 2026, del estudio de MapaLocal sobre la IA de Google en búsquedas locales"
+    }
+  ],
+  "keywords": [
+    "Spain",
+    "España",
+    "ChatGPT",
+    "Perplexity",
+    "generative engine optimization",
+    "GEO",
+    "AI search",
+    "local business",
+    "Google Maps",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "chatgpt-perplexity-recomendaciones-negocios-locales-2026",
+      "path": "chatgpt-perplexity-recomendaciones-negocios-locales-2026.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "ciudad",
+            "type": "string",
+            "description": "City"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Business type (dentists, plumbers, lawyers, restaurants)"
+          },
+          {
+            "name": "pregunta",
+            "type": "string",
+            "description": "Exact question asked to the assistants"
+          },
+          {
+            "name": "negocios_chatgpt",
+            "type": "integer",
+            "description": "Businesses highlighted by ChatGPT in its answer"
+          },
+          {
+            "name": "negocios_perplexity",
+            "type": "integer",
+            "description": "Businesses highlighted by Perplexity"
+          },
+          {
+            "name": "negocios_en_ambos",
+            "type": "integer",
+            "description": "Businesses appearing in both answers"
+          },
+          {
+            "name": "negocios_mapa_google",
+            "type": "integer",
+            "description": "Businesses in the Google map for the equivalent search"
+          },
+          {
+            "name": "del_mapa_en_chatgpt",
+            "type": "integer",
+            "description": "Google map businesses also recommended by ChatGPT"
+          },
+          {
+            "name": "del_mapa_en_perplexity",
+            "type": "integer",
+            "description": "Google map businesses also recommended by Perplexity"
+          },
+          {
+            "name": "webs_consultadas_chatgpt",
+            "type": "string",
+            "description": "Domains ChatGPT consulted or cited, separated by « | »"
+          },
+          {
+            "name": "webs_consultadas_perplexity",
+            "type": "string",
+            "description": "Domains Perplexity consulted or cited, separated by « | »"
+          },
+          {
+            "name": "fuente",
+            "type": "string",
+            "description": "Source of each row"
+          }
+        ]
+      }
+    }
+  ]
+}

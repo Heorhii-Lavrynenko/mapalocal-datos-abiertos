@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Qué negocios locales recomiendan ChatGPT y Perplexity en 12 ciudades de España (2026)"
+authors:
+  - family-names: Lavrynenko
+    given-names: Heorhii
+    orcid: "https://orcid.org/0009-0006-5449-9494"
+    affiliation: MapaLocal
+version: "2026.1"
+date-released: 2026-12-09
+license: CC-BY-4.0
+url: "https://mapalocal.es/investigaciones/chatgpt-perplexity-recomiendan-negocios-locales/"
+keywords:
+  - "Spain"
+  - "España"
+  - "ChatGPT"
+  - "Perplexity"
+  - "generative engine optimization"
+  - "GEO"
+  - "AI search"
+  - "local business"
+  - "Google Maps"
+  - "open data"
+doi: "10.5281/zenodo.25383095"
