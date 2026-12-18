@@ -1,0 +1,117 @@
+{
+  "name": "quien-aparece-google-negocios-locales-14-ciudades-2026",
+  "title": "Who appears on Google when searching for a local business: result types in 14 Spanish cities (2026)",
+  "description": "Website types among the top 10 organic Google Spain results (mobile, Spanish) for 288 searches for 12 types of local business in 12 cities on 25–26 November 2026: business websites, directories and platforms, «best of» lists, social networks, media and job portals, by city, sector and query form, plus presence of the main platforms. Granada and Vigo (12 December 2026) are included outside the totals. Compiled by MapaLocal.",
+  "homepage": "https://mapalocal.es/investigaciones/quien-aparece-google-buscar-negocio-local/",
+  "version": "2026.1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Heorhii Lavrynenko",
+      "role": "author",
+      "organization": "MapaLocal"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google España, resultados orgánicos en móvil en español, 25 y 26 de noviembre de 2026; Granada y Vigo, 12 de diciembre de 2026"
+    },
+    {
+      "title": "Clasificación de dominios y cálculos: elaboración propia de MapaLocal"
+    }
+  ],
+  "keywords": [
+    "Spain",
+    "España",
+    "local SEO",
+    "Google",
+    "SERP",
+    "directories",
+    "local business",
+    "local search",
+    "GEO",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "quien-aparece-google-negocios-locales-14-ciudades-2026",
+      "path": "quien-aparece-google-negocios-locales-14-ciudades-2026.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "grupo",
+            "type": "string",
+            "description": "Row type: total, query form, sector, city or platform"
+          },
+          {
+            "name": "nombre",
+            "type": "string",
+            "description": "Group name (e.g. «Dentistas», «Alicante», «Facebook»)"
+          },
+          {
+            "name": "busquedas",
+            "type": "integer",
+            "description": "Searches with organic results in the group"
+          },
+          {
+            "name": "pct_webs_negocios",
+            "type": "number",
+            "description": "% of the top-10 organic results that are business or chain websites"
+          },
+          {
+            "name": "pct_directorios_plataformas",
+            "type": "number",
+            "description": "% that are directories and platforms (guides, reviews, bookings, quotes)"
+          },
+          {
+            "name": "pct_webs_rankings",
+            "type": "number",
+            "description": "% that are «the best» list websites"
+          },
+          {
+            "name": "pct_redes_sociales",
+            "type": "number",
+            "description": "% that are social networks"
+          },
+          {
+            "name": "pct_medios",
+            "type": "number",
+            "description": "% that are media"
+          },
+          {
+            "name": "pct_empleo_anuncios",
+            "type": "number",
+            "description": "% that are job and classified-ad portals"
+          },
+          {
+            "name": "pct_primer_resultado_negocio",
+            "type": "number",
+            "description": "% of searches where the first organic result is a business website"
+          },
+          {
+            "name": "pct_primer_resultado_directorio",
+            "type": "number",
+            "description": "% of searches where the first organic result is a directory or platform"
+          },
+          {
+            "name": "pct_busquedas_con_mapa",
+            "type": "number",
+            "description": "% of searches with a business map (local pack); empty in some rows"
+          },
+          {
+            "name": "fuente",
+            "type": "string",
+            "description": "Source or note; in «plataforma» rows it holds the % of searches with that platform in the top 10; Granada and Vigo are outside the totals"
+          }
+        ]
+      }
+    }
+  ]
+}

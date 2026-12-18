@@ -1,0 +1,48 @@
+grupo,nombre,busquedas,pct_webs_negocios,pct_directorios_plataformas,pct_webs_rankings,pct_redes_sociales,pct_medios,pct_empleo_anuncios,pct_primer_resultado_negocio,pct_primer_resultado_directorio,pct_busquedas_con_mapa,fuente
+total,Total,279,33.0,42.4,10.1,11.3,2.8,0.4,26.5,49.1,87.5,"Google ES móvil, 25-26 nov 2026"
+forma,negocio + ciudad,144,37.3,40.3,9.1,10.6,2.4,0.3,34.0,41.0,,
+forma,mejor negocio en ciudad,135,28.2,44.8,11.3,12.0,3.3,0.5,18.5,57.8,,
+sector,Abogados,23,36.2,44.7,11.1,6.0,2.0,0.0,26.1,65.2,100.0,
+sector,Academias de inglés,22,42.5,33.3,6.9,14.4,1.7,1.1,50.0,27.3,95.5,
+sector,Dentistas,24,27.2,50.5,9.4,11.4,1.5,0.0,16.7,41.7,95.8,
+sector,Fisioterapeutas,24,31.7,50.5,7.4,7.9,1.0,1.5,16.7,75.0,100.0,
+sector,Fontaneros,22,44.1,37.4,6.7,8.4,2.2,1.1,40.9,59.1,100.0,
+sector,Gestorías,23,37.6,43.5,4.8,11.8,2.2,0.0,30.4,56.5,100.0,
+sector,Gimnasios,24,32.5,35.4,12.1,17.5,2.4,0.0,16.7,29.2,58.3,
+sector,Inmobiliarias,24,34.6,40.0,14.6,8.8,2.0,0.0,41.7,29.2,87.5,
+sector,Peluquerías,24,22.3,47.3,14.1,14.7,1.6,0.0,20.8,54.2,79.2,
+sector,Restaurantes,24,32.4,32.4,21.1,9.9,3.8,0.5,4.2,62.5,41.7,
+sector,Talleres mecánicos,22,22.6,50.8,4.0,11.9,10.2,0.6,18.2,50.0,95.5,
+sector,Veterinarios,23,33.0,43.6,6.4,13.3,3.7,0.0,39.1,39.1,100.0,
+ciudad,Alicante,23,28.7,49.2,8.7,10.8,2.1,0.5,13.0,47.8,,
+ciudad,Barcelona,24,36.5,36.0,15.0,7.0,4.5,1.0,25.0,54.2,,
+ciudad,Benidorm,22,35.4,40.4,5.6,15.2,3.4,0.0,40.9,45.5,,
+ciudad,Bilbao,23,34.4,42.6,10.4,9.3,3.3,0.0,8.7,60.9,,
+ciudad,Elche,23,30.8,54.4,4.1,10.7,0.0,0.0,30.4,65.2,,
+ciudad,Madrid,24,26.6,34.8,19.3,13.5,4.8,1.0,25.0,33.3,,
+ciudad,Murcia,22,33.5,45.5,8.0,12.5,0.6,0.0,13.6,68.2,,
+ciudad,Málaga,23,41.3,32.0,14.1,10.7,1.5,0.5,26.1,39.1,,
+ciudad,Sevilla,24,35.1,40.3,12.3,10.0,1.9,0.5,25.0,37.5,,
+ciudad,Torrevieja,24,29.0,47.7,3.1,12.4,7.8,0.0,41.7,45.8,,
+ciudad,Valencia,23,31.5,43.7,11.7,11.7,1.0,0.5,34.8,39.1,,
+ciudad,Zaragoza,24,33.0,45.5,6.5,12.0,2.5,0.5,33.3,54.2,,
+plataforma,Facebook,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 45.5
+plataforma,Yelp,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 37.3
+plataforma,Páginas Amarillas,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 28.3
+plataforma,Instagram,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 24.4
+plataforma,Infobel,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 6.5
+plataforma,Cylex,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 5.7
+plataforma,Servipyme,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 5.4
+plataforma,Empresite,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 5.0
+plataforma,Fresha,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 5.0
+plataforma,Zokko,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 4.3
+plataforma,Tripadvisor,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 3.9
+plataforma,QDQ,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 3.6
+plataforma,Treatwell,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 3.6
+plataforma,Top Doctors,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 2.9
+plataforma,Fotocasa,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 2.5
+plataforma,Doctoralia,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 2.2
+plataforma,Habitissimo,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 2.2
+plataforma,Idealista,279,,,,,,,,,,% de búsquedas con la plataforma en el top 10: 1.4
+ciudad,Granada,24,45.3,38.8,8.5,6.5,1.0,0.0,29.2,70.8,,Añadida el 13 dic 2026; datos del 12 dic 2026; fuera de los totales
+ciudad,Vigo,24,47.9,34.1,10.0,6.6,1.4,0.0,29.2,50.0,,Añadida el 13 dic 2026; datos del 12 dic 2026; fuera de los totales

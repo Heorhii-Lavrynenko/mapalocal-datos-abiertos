@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Quién aparece en Google al buscar un negocio local: tipos de resultados en 14 ciudades de España (2026)"
+authors:
+  - family-names: Lavrynenko
+    given-names: Heorhii
+    orcid: "https://orcid.org/0009-0006-5449-9494"
+    affiliation: MapaLocal
+version: "2026.1"
+date-released: 2026-12-10
+license: CC-BY-4.0
+url: "https://mapalocal.es/investigaciones/quien-aparece-google-buscar-negocio-local/"
+keywords:
+  - "Spain"
+  - "España"
+  - "local SEO"
+  - "Google"
+  - "SERP"
+  - "directories"
+  - "local business"
+  - "local search"
+  - "GEO"
+  - "open data"
+doi: "10.5281/zenodo.25384411"
